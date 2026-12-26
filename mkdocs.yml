@@ -1,5 +1,5 @@
 site_name: "3DCGHUB CC0 3D Assets MCP & SDK"
-site_url: "https://3dcghub.github.io/cc0-mcp/"
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, "https://3dcghub.github.io/cc0-mcp/"]
 site_description: "Open-source MCP server, CLI, and TypeScript SDK for searching 32,000+ CC0 1.0 3D models (GLB/FBX), PBR textures, and 32-bit HDRI skies for Three.js, Unreal Engine 5, Unity 6, and Blender."
 repo_url: "https://github.com/3dcghub/cc0-mcp"
 repo_name: "3dcghub/cc0-mcp"
