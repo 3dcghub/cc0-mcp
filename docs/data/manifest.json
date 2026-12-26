@@ -1,0 +1,220 @@
+{
+  "generatedAt": "2026-12-26",
+  "catalogUrl": "https://3dcghub.com/cc0/",
+  "guidesUrl": "https://3dcghub.com/cc0/guides/",
+  "totalAssets": 32143,
+  "categories": [
+    {
+      "slug": "hdris-skies",
+      "name": "HDRIs & Skies",
+      "count": 1532,
+      "hubUrl": "https://3dcghub.com/cc0/hdris-skies/",
+      "subcategories": [
+        {
+          "slug": "outdoor-natural",
+          "count": 1058
+        },
+        {
+          "slug": "urban-architecture",
+          "count": 169
+        },
+        {
+          "slug": "skies-clouds",
+          "count": 278
+        },
+        {
+          "slug": "studio-indoor",
+          "count": 27
+        }
+      ]
+    },
+    {
+      "slug": "pbr-materials",
+      "name": "PBR Materials",
+      "count": 3165,
+      "hubUrl": "https://3dcghub.com/cc0/pbr-materials/",
+      "subcategories": [
+        {
+          "slug": "wood-bark",
+          "count": 442
+        },
+        {
+          "slug": "brick-stone",
+          "count": 1426
+        },
+        {
+          "slug": "ground-nature",
+          "count": 253
+        },
+        {
+          "slug": "metal-rust",
+          "count": 233
+        },
+        {
+          "slug": "fabric-leather",
+          "count": 164
+        },
+        {
+          "slug": "general-surfaces",
+          "count": 433
+        },
+        {
+          "slug": "substances-sbsar",
+          "count": 214
+        }
+      ]
+    },
+    {
+      "slug": "3d-models",
+      "name": "3D Models",
+      "count": 27240,
+      "hubUrl": "https://3dcghub.com/cc0/3d-models/",
+      "subcategories": [
+        {
+          "slug": "nature-plants",
+          "count": 1807
+        },
+        {
+          "slug": "props-tools",
+          "count": 15174
+        },
+        {
+          "slug": "furniture-decor",
+          "count": 2879
+        },
+        {
+          "slug": "vehicles-machines",
+          "count": 3183
+        },
+        {
+          "slug": "characters-creatures",
+          "count": 1149
+        },
+        {
+          "slug": "architecture-structures",
+          "count": 2415
+        },
+        {
+          "slug": "food-produce",
+          "count": 633
+        }
+      ]
+    },
+    {
+      "slug": "decals-atlases",
+      "name": "Decals & Atlases",
+      "count": 197,
+      "hubUrl": "https://3dcghub.com/cc0/decals-atlases/",
+      "subcategories": [
+        {
+          "slug": "surface-decals",
+          "count": 129
+        },
+        {
+          "slug": "images-backdrops",
+          "count": 9
+        },
+        {
+          "slug": "foliage-atlases",
+          "count": 59
+        }
+      ]
+    },
+    {
+      "slug": "brushes",
+      "name": "Brushes",
+      "count": 4,
+      "hubUrl": "https://3dcghub.com/cc0/brushes/",
+      "subcategories": [
+        {
+          "slug": "sculpt-alphas",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "slug": "terrains",
+      "name": "Terrains",
+      "count": 5,
+      "hubUrl": "https://3dcghub.com/cc0/terrains/",
+      "subcategories": [
+        {
+          "slug": "mountains-valleys",
+          "count": 5
+        }
+      ]
+    }
+  ],
+  "providers": {
+    "polyhaven": 2487,
+    "3dassets": 22849,
+    "ambientcg": 2972,
+    "grab3d": 3835
+  },
+  "shards": [
+    {
+      "category": "hdris-skies",
+      "categoryName": "HDRIs & Skies",
+      "file": "hdris-skies.json",
+      "count": 1532,
+      "bytes": 256155,
+      "hubUrl": "https://3dcghub.com/cc0/hdris-skies/"
+    },
+    {
+      "category": "pbr-materials",
+      "categoryName": "PBR Materials",
+      "file": "pbr-materials.json",
+      "count": 3165,
+      "bytes": 483922,
+      "hubUrl": "https://3dcghub.com/cc0/pbr-materials/"
+    },
+    {
+      "category": "3d-models",
+      "categoryName": "3D Models",
+      "file": "3d-models-1.json",
+      "count": 10000,
+      "bytes": 2072473,
+      "hubUrl": "https://3dcghub.com/cc0/3d-models/"
+    },
+    {
+      "category": "3d-models",
+      "categoryName": "3D Models",
+      "file": "3d-models-2.json",
+      "count": 10000,
+      "bytes": 2041443,
+      "hubUrl": "https://3dcghub.com/cc0/3d-models/"
+    },
+    {
+      "category": "3d-models",
+      "categoryName": "3D Models",
+      "file": "3d-models-3.json",
+      "count": 7240,
+      "bytes": 1186774,
+      "hubUrl": "https://3dcghub.com/cc0/3d-models/"
+    },
+    {
+      "category": "decals-atlases",
+      "categoryName": "Decals & Atlases",
+      "file": "decals-atlases.json",
+      "count": 197,
+      "bytes": 30501,
+      "hubUrl": "https://3dcghub.com/cc0/decals-atlases/"
+    },
+    {
+      "category": "brushes",
+      "categoryName": "Brushes",
+      "file": "brushes.json",
+      "count": 4,
+      "bytes": 592,
+      "hubUrl": "https://3dcghub.com/cc0/brushes/"
+    },
+    {
+      "category": "terrains",
+      "categoryName": "Terrains",
+      "file": "terrains.json",
+      "count": 5,
+      "bytes": 736,
+      "hubUrl": "https://3dcghub.com/cc0/terrains/"
+    }
+  ]
+}

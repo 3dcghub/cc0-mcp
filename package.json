@@ -1,0 +1,62 @@
+{
+  "name": "@3dcghub/cc0-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol (MCP) server, CLI, and TypeScript SDK for searching and downloading 32,000+ CC0 1.0 public-domain 3D models (GLB/FBX), PBR materials, and 32-bit HDRI skies across Poly Haven, ambientCG, Grab3D, and 3DAssets.dev via 3DCGHUB.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://3dcghub.com/cc0/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3dcghub/cc0-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/3dcghub/cc0-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "cc0",
+    "3d-models",
+    "pbr-materials",
+    "hdri",
+    "gltf",
+    "glb",
+    "threejs",
+    "react-three-fiber",
+    "unreal-engine-5",
+    "unity",
+    "blender",
+    "godot",
+    "gamedev",
+    "public-domain"
+  ],
+  "bin": {
+    "3dcghub-cc0-mcp": "./bin/3dcghub-cc0-mcp.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/mod.d.ts",
+      "import": "./dist/mod.js"
+    }
+  },
+  "files": [
+    "bin",
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/mcp.test.mjs",
+    "start": "node ./bin/3dcghub-cc0-mcp.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

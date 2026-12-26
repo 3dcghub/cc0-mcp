@@ -1,0 +1,14 @@
+{
+  "name": "@3dcghub/cc0-mcp",
+  "version": "0.1.0",
+  "license": "MIT",
+  "exports": "./src/mod.ts",
+  "publish": {
+    "include": [
+      "LICENSE",
+      "README.md",
+      "jsr.json",
+      "src/**/*.ts"
+    ]
+  }
+}
