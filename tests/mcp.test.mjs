@@ -32,6 +32,15 @@ test("MCP JSON-RPC initialize, tools/list, and get_engine_import_guide work over
   assert.ok(parsed.guides.length >= 1);
   assert.match(parsed.guides[0].url, /^https:\/\/3dcghub\.com\/cc0\/guides\//);
   assert.equal(ENGINE_IMPORT_GUIDES.length, 8);
+  assert.equal(
+    ENGINE_IMPORT_GUIDES.some((g) => g.url.includes("poly-haven-vs-ambientcg-cc0-sources")),
+    false,
+    "retired broken CC0 guide slug must not appear in MCP output",
+  );
+  assert.equal(
+    ENGINE_IMPORT_GUIDES.some((g) => g.url === "https://3dcghub.com/cc0/guides/compare-cc0-3d-asset-libraries/"),
+    true,
+  );
   assert.ok(getEngineImportGuides("threejs").length >= 1);
 });
 

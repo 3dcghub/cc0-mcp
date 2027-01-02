@@ -30,14 +30,14 @@ Search and download commercial-safe, zero-attribution **GLB/FBX 3D models**, **1
 
 ### Cursor / Claude Desktop / Windsurf / Cline / Antigravity
 
-Clone & build once (or run via `npx` / `deno` from JSR):
+Run directly from GitHub via `npx` (zero manual clone required):
 
 ```json
 {
   "mcpServers": {
     "3dcghub-cc0": {
       "command": "npx",
-      "args": ["-y", "jsr", "run", "@3dcghub/cc0-mcp"]
+      "args": ["-y", "github:3dcghub/cc0-mcp"]
     }
   }
 }
@@ -117,7 +117,8 @@ console.log(detail.variants);
 - [Blender 4.2 LTS & 5.x Add-ons, Extensions & CC0 Asset Browser Setup](https://3dcghub.com/cc0/guides/blender-4-and-5-addon-asset-browser-workflow-guide/)
 - [UE5 Character & FPS Animation Retargeting (UE4 Mannequin, Manny & GASP)](https://3dcghub.com/cc0/guides/ue5-character-animation-ik-rig-retargeting-guide/)
 - [Importing CC0 PBR Materials & 32-bit HDRIs Across Unreal, Blender & Unity](https://3dcghub.com/cc0/guides/import-cc0-pbr-hdri-unreal-blender-unity/)
-- [Poly Haven vs ambientCG vs Grab3D vs 3DAssets.dev Comparison](https://3dcghub.com/cc0/guides/poly-haven-vs-ambientcg-cc0-sources/)
+- [Poly Haven vs ambientCG vs Grab3D vs 3DAssets.dev Comparison](https://3dcghub.com/cc0/guides/compare-cc0-3d-asset-libraries/)
+- [2027 UE5, Unity 6 & Blender 4/5 Curated Engine Asset Comparison Guides](https://3dcghub.com/guides/)
 
 ---
 

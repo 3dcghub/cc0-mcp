@@ -12,6 +12,7 @@ Instead of hallucinating broken asset URLs or placeholder cubes during Three.js,
 | **PBR Materials** | 3,160+ | `1K`–`8K` `.png`, `.jpg`, `.exr`, `.sbsar` | [3DCGHUB CC0 PBR Materials](https://3dcghub.com/cc0/pbr-materials/) |
 | **HDRIs & Skies** | 1,530+ | `1K`–`16K+` 32-bit `.exr`, `.hdr` | [3DCGHUB CC0 HDRIs & Skies](https://3dcghub.com/cc0/hdris-skies/) |
 | **Engine & Format Guides** | 8 Guides | UE5, Unity 6, Blender 4/5, Three.js | [CC0 Technical Guides Hub](https://3dcghub.com/cc0/guides/) |
+| **2027 Engine Comparisons** | 70 Roundups | UE5, Unity 6 URP/HDRP, Blender 4/5 | [2027 Engine Asset Comparison Hub](https://3dcghub.com/guides/) |
 
 ## Configure in Your MCP Client
 
@@ -22,7 +23,7 @@ Add `@3dcghub/cc0-mcp` to `claude_desktop_config.json`, `.cursor/mcp.json`, or y
   "mcpServers": {
     "3dcghub-cc0": {
       "command": "npx",
-      "args": ["-y", "jsr", "run", "@3dcghub/cc0-mcp"]
+      "args": ["-y", "github:3dcghub/cc0-mcp"]
     }
   }
 }

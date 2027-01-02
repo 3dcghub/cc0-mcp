@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.3dcghub/cc0-mcp",
+  "description": "Search 32,000+ CC0 1.0 3D models (GLB/FBX), PBR textures, and 32-bit HDRIs across Poly Haven, ambientCG, Grab3D & 3DAssets.dev.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/3dcghub/cc0-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "homepage": "https://3dcghub.com/cc0/",
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "@3dcghub/cc0-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

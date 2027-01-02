@@ -187,10 +187,10 @@ export const ENGINE_IMPORT_GUIDES: readonly EngineImportGuide[] = [
     ]
   },
   {
-    slug: "poly-haven-vs-ambientcg-cc0-sources",
+    slug: "compare-cc0-3d-asset-libraries",
     engine: "pbr-normals",
     title: "Poly Haven vs ambientCG vs Grab3D vs 3DAssets.dev: CC0 Provider Comparison",
-    url: "https://3dcghub.com/cc0/guides/poly-haven-vs-ambientcg-cc0-sources/",
+    url: "https://3dcghub.com/cc0/guides/compare-cc0-3d-asset-libraries/",
     quickChecklist: [
       "Poly Haven excels at hero photogrammetry 3D props, 16K+ 32-bit HDRI skies, and curated PBR scans.",
       "ambientCG offers 2,000+ tileable procedural & scanned PBR surfaces plus .sbsar Substance archives.",

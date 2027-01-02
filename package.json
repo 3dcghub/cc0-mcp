@@ -1,6 +1,6 @@
 {
   "name": "@3dcghub/cc0-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Model Context Protocol (MCP) server, CLI, and TypeScript SDK for searching and downloading 32,000+ CC0 1.0 public-domain 3D models (GLB/FBX), PBR materials, and 32-bit HDRI skies across Poly Haven, ambientCG, Grab3D, and 3DAssets.dev via 3DCGHUB.",
   "license": "MIT",
   "type": "module",
@@ -52,6 +52,7 @@
   },
   "scripts": {
     "build": "tsc",
+    "prepare": "npm run build",
     "test": "npm run build && node --test tests/mcp.test.mjs",
     "start": "node ./bin/3dcghub-cc0-mcp.mjs"
   },
